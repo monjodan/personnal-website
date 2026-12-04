@@ -84,11 +84,11 @@
     mask-composite: intersect; }
   #move { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
   .door { position: absolute; margin: 0; padding: 0; border: 0; background: transparent; cursor: zoom-in; border-radius: 8px; }
-  .inside .door, .inside .tag { pointer-events: none; }
+  .inside .door, .inside .tag, #room.inside .tag b, #room.inside .tag span { pointer-events: none; }
   /* inside a door, anywhere but the card brings the camera back out */
   #room.inside { cursor: zoom-out; }
   #room.inside #card, #room.inside #back { cursor: auto; }
-  #room.loupe .door, #room.loupe.inside { cursor: none; }
+  #room.loupe .door, #room.loupe .tag b, #room.loupe .tag span, #room.loupe.inside { cursor: none; }
   #room.loupe.inside #card, #room.loupe.inside #back { cursor: auto; }
 
   /* the glass that follows a mouse: a plus over a door, a minus once inside */
@@ -103,7 +103,8 @@
 
   /* a door's name, written beside it on the desk (under it, or over it where something else lies below): always there, fuller when the door is looked at */
   .tag { position: absolute; transform: translate(-50%, 0) scale(var(--tag, 1)); transform-origin: 50% 0; display: grid; justify-items: center; gap: 5px; pointer-events: none; white-space: nowrap;
-    text-align: center; transition: opacity .4s ease; }
+    text-align: center; transition: opacity .4s ease; -webkit-user-select: none; user-select: none; }
+  .tag b, .tag.on span { pointer-events: auto; cursor: zoom-in; }       /* a name is a way in too: it answers as its door does */
   .tag b { display: inline-flex; align-items: center; gap: 9px; padding: 7px 13px; font-size: 13px; font-weight: 600; letter-spacing: 0.11em; text-transform: uppercase;
     background: var(--veil); border: 1px solid var(--line); border-radius: 2px; transition: background .3s ease, border-color .3s ease; }
   .tag b::before { content: ''; width: 6px; height: 6px; border-radius: 50%; border: 1.5px solid var(--accent); transition: background .3s ease; }
@@ -223,10 +224,12 @@
   var META = {"width": 1920, "height": 1200, "steps": 24, "notebook": {"box": [1086, 587, 531, 376], "label": [1427, 926], "centre": 0.7043, "close_centre": 0.6467}, "drawing": {"box": [457, 732, 740, 255], "label": [706, 949], "centre": 0.4311, "close_centre": 0.6091}, "rig": {"box": [142, 181, 657, 667], "label": [520, 784], "centre": 0.2451, "close_centre": 0.6642}, "laptop": {"box": [653, 283, 643, 528], "label": [945, 755], "centre": 0.5079, "close_centre": 0.5715}, "cards": {"box": [1533, 622, 264, 208], "label": [1652, 812], "centre": 0.8673, "close_centre": 0.6384}, "move": 56, "bytes": {"desk": 282518, "notebook": 667380, "drawing": 669614, "rig": 1213051, "laptop": 1100941, "cards": 247720}, "pics": "media/home/"};
   var W = META.width, H = META.height, N = META.steps, M = META.move, PICS = META.pics || '';      // PICS: the folder the pictures are in, when it is not the page's own
   // What each door says: one message, the facts, and where to go from here. `at` puts a door's name somewhere other than under it.
+  // `hit` names the places of the picture that lead to a door (left, top, width, height), when they are not simply its own part: the first is the door itself,
+  // the others are things beside it that lead the same way (the standing notebook; the lamp and the ink by the cards).
   // `focus` is the point of the close view (across, down) that a phone keeps in sight: it shows a third of the picture's width, and its lower half is under the card.
   var LINKEDIN = 'https://www.linkedin.com/in/jordan-monnet-65123028/';
   var DOORS = [
-    { id: 'notebook', name: 'Studio Monjo', hint: 'Notebooks, by hand', seconds: 0.8, focus: [0.75, 0.52],     // on a phone, look at the written page
+    { id: 'notebook', name: 'Studio Monjo', hint: 'Notebooks, by hand', seconds: 0.8, hit: [[1325, 748, 258, 204], [1262, 484, 188, 264]], focus: [0.75, 0.52],     // on a phone, look at the written page
       eyebrow: 'Studio Monjo · Seoul', title: 'Notebooks, by hand.',
       body: 'A French writing house in Seoul. I started it after years of building AI products, wanting to make something with my hands. Each notebook is cut, folded and stitched on the bench: a space to think with yourself.',
       facts: [['Makes', 'Hand-bound notebooks'], ['Runs', 'Small workshops']],
@@ -246,10 +249,10 @@
       body: 'I co-founded two AI companies and led product and technology at both. At nr2 we built AI for research and decision workflows, moving from our own machine-learning models to open-weight LLMs.',
       facts: [['nr2', 'Co-founder & CEO · 2019–2025'], ['Karakul', 'Co-founder & CPO · sold in 2019'], ['Clients', 'L’Oréal, Pernod Ricard, World Economic Forum, KEPCO'], ['Recognised', 'French Tech F2 · 40 under 40 in France–China AI']],
       links: [['Message me on LinkedIn', LINKEDIN]] },
-    { id: 'cards', name: 'Investing', hint: 'A fund and advisory', seconds: 0.7, at: [1700, 822], focus: [0.65, 0.31],
+    { id: 'cards', name: 'Investing', hint: 'A fund and advisory', seconds: 0.7, at: [1700, 822], hit: [[1583, 690, 172, 144], [1500, 406, 168, 208], [1515, 614, 95, 118]], focus: [0.65, 0.31],
       eyebrow: 'Investing', title: 'I back and advise founders.',
       body: 'I co-created Ignite Innovation and built its portfolio of early-stage technology companies, mostly in South Korea. I also work with South Korean and Japanese startups going abroad.',
-      facts: [['Ignite Innovation', 'Founding Partner · 2021\u2013now'], ['The fund', '$35M, 24 early-stage companies backed'], ['Portfolio', 'Two unicorns and three acquisitions'], ['HEC Paris Incubator', 'Venture Advisor · 2026\u2013now']],
+      facts: [['Ignite Innovation', 'Founding Partner · 2021\u2013now'], ['The fund', '$35M, 24 early-stage companies backed'], ['Portfolio', 'Four unicorns and three acquisitions'], ['HEC Paris Incubator', 'Venture Advisor · 2026\u2013now']],
       links: [['Visit Ignite', 'https://igniteinnovation.com/'], ['Message me on LinkedIn', LINKEDIN]] }
   ];
   var room = document.getElementById('room'), stage = document.getElementById('stage'), desk = document.getElementById('desk');
@@ -405,16 +408,21 @@
     d.going = stepsFilm(d, mv);
     fetchPicture(PICS + d.id + '/wake.jpg', d.id, META.bytes[d.id], function (im) { d.waking.set(im); });
     var b = document.createElement('button'); b.type = 'button'; b.className = 'door'; b.setAttribute('aria-label', d.name + ': ' + d.hint);
-    var inset = d.id === 'notebook' ? [0.47, 0.20, 0.44, 0.64] : [0.10, 0.10, 0.80, 0.80];       // shut, the notebook is only the right half of its part
-    b.style.left = (d.box[0] + d.box[2] * inset[0]) + 'px'; b.style.top = (d.box[1] + d.box[3] * inset[1]) + 'px';
-    b.style.width = (d.box[2] * inset[2]) + 'px'; b.style.height = (d.box[3] * inset[3]) + 'px';
-    stage.appendChild(b); d.button = b;
+    var hit = d.hit || [[d.box[0] + d.box[2] * 0.10, d.box[1] + d.box[3] * 0.10, d.box[2] * 0.80, d.box[3] * 0.80]];
+    var ways = hit.map(function (r, k) {                             // the door is a button; the other places that lead to it are not said twice to a screen reader
+      var el = b; if (k) { el = document.createElement('div'); el.className = 'door'; el.setAttribute('aria-hidden', 'true'); }
+      el.style.left = r[0] + 'px'; el.style.top = r[1] + 'px'; el.style.width = r[2] + 'px'; el.style.height = r[3] + 'px';
+      stage.appendChild(el); return el;
+    });
+    d.button = b;
     var t = document.createElement('div'); t.className = 'tag';
     var nb = document.createElement('b'); nb.textContent = d.name; var hs = document.createElement('span'); hs.textContent = d.hint;
     var where = d.at || m.label; if (where[2] === 'above') t.classList.add('above');
     t.appendChild(nb); t.appendChild(hs); t.style.left = where[0] + 'px'; t.style.top = where[1] + 'px';
-    stage.appendChild(t); d.tag = t;
+    stage.appendChild(t); d.tag = t; ways.push(t);
+    var resting = 0;
     function wake() {
+      window.clearTimeout(resting);
       if (inside || dragged) return;
       if (stops) { if (ORDER[at] !== d) goStop(ORDER.indexOf(d), 500); return; }
       touched = true; guide.classList.add('gone');
@@ -422,12 +430,18 @@
       stage.insertBefore(d.canvas, mv);                             // the one being looked at lies over the others
       d.tag.classList.add('on'); d.waking.go(N); d.going.load();
     }
-    function sleep() { if (inside || stops) return; d.tag.classList.remove('on'); d.waking.go(0); }
-    b.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') wake(); });
-    b.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') sleep(); });
+    function sleep() {                                              // a moment later: going from one of its places to another, or to its name, a door stays awake
+      window.clearTimeout(resting);
+      resting = window.setTimeout(function () { if (inside || stops) return; d.tag.classList.remove('on'); d.waking.go(0); }, 90);
+    }
+    ways.forEach(function (el) {
+      el.setAttribute('data-door', d.id);
+      el.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') wake(); });
+      el.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') sleep(); });
+      el.addEventListener('click', function () { if (!dragged) enter(d); });
+    });
     b.addEventListener('focus', wake);
     b.addEventListener('blur', sleep);
-    b.addEventListener('click', function () { if (!dragged) enter(d); });
   });
 
   // ---- stops: on a narrow window the desk is walked one thing at a time, from left to right as they lie. The thing in front of the visitor is awake;
@@ -493,20 +507,20 @@
     d.going.go(0, function () {
       inside = null; room.classList.remove('inside'); place(); d.button.blur(); glass(); d.going.release();
       if (stops) return goStop(ORDER.indexOf(d), 0);                // at a stop, the thing in front stays awake
-      var under = document.elementFromPoint(mx, my);                // still over the door it came out of: that door stays awake
-      if (mouse && under === d.button) d.tag.classList.add('on'); else d.waking.go(0);
+      var under = document.elementFromPoint(mx, my); under = under && under.closest('[data-door]');      // still over the door it came out of: that door stays awake
+      if (mouse && under && under.getAttribute('data-door') === d.id) d.tag.classList.add('on'); else d.waking.go(0);
     });
   }
   back.addEventListener('click', leave);
   // inside, a click anywhere but the card comes back out
-  room.addEventListener('click', function (e) { if (inside && !e.target.closest('#card, #back, .door, #stops')) leave(); });
+  room.addEventListener('click', function (e) { if (inside && !e.target.closest('#card, #back, [data-door], #stops')) leave(); });
 
   // ---- the glass: follows a mouse, shows a plus over a door and a minus inside; a finger never sees it
   var loupe = document.getElementById('loupe'), mouse = false, mx = -1, my = -1;
   function glass(target) {
     if (!mouse) return loupe.classList.remove('on');
     target = target || document.elementFromPoint(mx, my);
-    var on = !!target && !loader.contains(target) && (inside ? !target.closest('#card, #back') : !!target.closest('.door') && !dragged);
+    var on = !!target && !loader.contains(target) && (inside ? !target.closest('#card, #back') : !!target.closest('[data-door]') && !dragged);
     loupe.classList.toggle('on', on); if (on) loupe.classList.toggle('minus', !!inside);
   }
   window.addEventListener('pointermove', function (e) {
