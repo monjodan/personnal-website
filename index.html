@@ -1,31 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jordan Monnet is a physicist turned investor and founder in Seoul. He co-created the Ignite Innovation Fund, co-founded two AI companies and makes notebooks by hand at Studio Monjo.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jordan Monnet — Physicist, AI founder, artist</title>
+<meta name="description" content="Jordan Monnet is a physicist, AI founder and artist in Seoul. A maker above all.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Jordan Monnet">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0b111e">
 <link rel="canonical" href="https://jordanmonnet.com/">
 <link rel="icon" href="/media/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Jordan Monnet — Journal" href="/writing/feed.xml">
-
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Jordan Monnet">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://jordanmonnet.com/">
-<meta property="og:title" content="Jordan Monnet — Investor, Founder &amp; Advisor">
-<meta property="og:description" content="Investor and founder in Seoul, working with technology companies between Asia and Europe.">
-<meta property="og:image" content="https://jordanmonnet.com/media/profile-photo.jpg">
-<meta property="og:image:alt" content="Jordan Monnet speaking on stage">
-
+<meta property="og:title" content="Jordan Monnet — Physicist, AI founder, artist">
+<meta property="og:description" content="Physicist, AI founder, artist. A maker above all.">
+<meta property="og:image" content="https://jordanmonnet.com/desk/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A desk in the evening: a magnetic-tweezers rig, a laptop, an ink drawing with a box of watercolours, two hand-sewn notebooks beside a lamp, and business cards.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Jordan Monnet — Investor, Founder &amp; Advisor">
-<meta name="twitter:description" content="Investor and founder in Seoul, working with technology companies between Asia and Europe.">
-<meta name="twitter:image" content="https://jordanmonnet.com/media/profile-photo.jpg">
-
-<title>Jordan Monnet — Investor, Founder &amp; Advisor</title>
+<meta name="twitter:title" content="Jordan Monnet — Physicist, AI founder, artist">
+<meta name="twitter:description" content="Physicist, AI founder, artist. A maker above all.">
+<meta name="twitter:image" content="https://jordanmonnet.com/desk/og.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,8 +32,7 @@
   "name": "Jordan Monnet",
   "url": "https://jordanmonnet.com/",
   "image": "https://jordanmonnet.com/media/profile-photo.jpg",
-  "jobTitle": ["Venture Investor", "Founder", "Venture Advisor"],
-  "description": "Physicist turned investor and founder in Seoul. Co-created the Ignite Innovation Fund, co-founded two AI companies and makes notebooks by hand at Studio Monjo.",
+  "description": "Physicist, AI founder and artist in Seoul. A maker above all.",
   "alumniOf": [
     {"@type": "CollegeOrUniversity", "name": "HEC Paris"},
     {"@type": "CollegeOrUniversity", "name": "Université Sorbonne Paris Cité"}
@@ -42,775 +40,527 @@
   "sameAs": [
     "https://www.linkedin.com/in/jordan-monnet-65123028/",
     "https://www.instagram.com/jmonnet/",
+    "https://scholar.google.com/citations?user=50RCOaoAAAAJ",
     "https://studiomonjo.com/"
-  ],
-  "knowsAbout": ["Venture capital", "Artificial intelligence", "Deep technology", "Cross-border strategy", "Technology commercialization", "Company building"]
+  ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&amp;display=swap">
 <style>
+  /* The whole window is the room: one picture of the desk, always filling it, never a frame round it.
+     Five things on the desk are doors. Looking at one wakes it; choosing it sends the camera in.
+     Every picture is rendered ahead; the page only plays them. One dark look on purpose: the room is the page. */
   :root {
-    --ink: #0f1f3d;
-    --ink-soft: #3d4a5c;
-    --muted: #6b7280;
-    --paper: #ffffff;
-    --paper-soft: #f4f5f7;
-    --white: #ffffff;
-    --navy: #0f1f3d;
-    --blue: #2a4a8a;
-    --accent: #2a4a8a;
-    --line: rgba(15, 31, 61, 0.14);
-    --line-light: rgba(255, 255, 255, 0.18);
-    --max: 1180px;
-    --gutter: clamp(20px, 4.5vw, 68px);
-    --nav-h: 72px;
-    --serif: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color-scheme: dark;
+    --room: #0b111e;
+    --ink: #eef1f6;
+    --ink-soft: #b9c2d2;
+    --line: rgba(255, 255, 255, 0.22);
+    --card: rgba(10, 16, 30, 0.86);
+    --veil: rgba(10, 16, 30, 0.70);
+    --accent: #a9c0df;
     --sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --gut: max(20px, env(safe-area-inset-left, 0px));
+    --gut-r: max(20px, env(safe-area-inset-right, 0px));
+    --top: max(20px, env(safe-area-inset-top, 0px));
+    --bottom: max(22px, env(safe-area-inset-bottom, 0px));
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--sans);
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  body.nav-open { overflow: hidden; }
-  img { max-width: 100%; }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--room); color: var(--ink); font-family: var(--sans); overflow: hidden; -webkit-font-smoothing: antialiased; }
+  button { font: inherit; color: inherit; }
   a { color: inherit; }
-  button { font: inherit; }
-  ::selection { background: var(--accent); color: var(--white); }
-  .skip-link {
-    position: fixed;
-    left: 16px;
-    top: -80px;
-    z-index: 1000;
-    padding: 12px 16px;
-    background: var(--ink);
-    color: var(--white);
-    text-decoration: none;
-    transition: top 0.2s ease;
-  }
-  .skip-link:focus { top: 16px; }
-
-  .site-nav {
-    position: fixed;
-    inset: 0 0 auto;
-    z-index: 100;
-    height: var(--nav-h);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 var(--gutter);
-    background: rgba(255, 255, 255, 0.92);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(16px);
-  }
-  .nav-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 11px;
-    text-decoration: none;
-    font-family: var(--serif);
-    font-size: 16px;
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    white-space: nowrap;
-  }
-  .nav-monogram {
-    width: 31px;
-    height: 31px;
-    display: grid;
-    place-items: center;
-    border: 1px solid var(--ink);
-    border-radius: 50%;
-    font-family: var(--sans);
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-  }
-  .nav-menu { display: flex; align-items: center; gap: clamp(18px, 2.7vw, 36px); }
-  .nav-menu > a {
-    color: var(--ink-soft);
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.09em;
-    text-decoration: none;
-    text-transform: uppercase;
-    transition: color 0.2s ease;
-  }
-  .nav-menu > a:hover { color: var(--accent); }
-  .nav-contact {
-    padding: 10px 17px;
-    border: 1px solid var(--ink);
-    color: var(--ink) !important;
-    transition: background 0.2s ease, color 0.2s ease !important;
-  }
-  .nav-contact:hover { background: var(--ink); color: var(--white) !important; }
-  .nav-toggle {
-    display: none;
-    width: 44px;
-    height: 44px;
-    margin-right: -8px;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: var(--ink);
-    cursor: pointer;
-  }
-  .nav-toggle span, .nav-toggle::before, .nav-toggle::after {
-    content: '';
-    display: block;
-    width: 22px;
-    height: 1px;
-    margin: 0 auto;
-    background: currentColor;
-    transition: transform 0.2s ease, opacity 0.2s ease;
-  }
-  .nav-toggle::before { transform: translateY(-6px); }
-  .nav-toggle::after { transform: translateY(6px); }
-  .nav-toggle[aria-expanded="true"] span { opacity: 0; }
-  .nav-toggle[aria-expanded="true"]::before { transform: translateY(1px) rotate(45deg); }
-  .nav-toggle[aria-expanded="true"]::after { transform: translateY(-1px) rotate(-45deg); }
-
-  .hero {
-    min-height: min(900px, 100svh);
-    padding: calc(var(--nav-h) + clamp(56px, 10vh, 112px)) var(--gutter) clamp(56px, 8vw, 96px);
-    border-bottom: 1px solid var(--line);
-    overflow: hidden;
-    position: relative;
-  }
-  .hero::before {
-    content: '';
-    position: absolute;
-    width: min(55vw, 700px);
-    aspect-ratio: 1;
-    right: -22vw;
-    top: 8%;
-    border: 1px solid var(--line);
-    border-radius: 50%;
-    pointer-events: none;
-  }
-  .hero-inner {
-    width: min(100%, var(--max));
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(280px, 330px);
-    gap: clamp(40px, 5vw, 72px);
-    align-items: center;
-    position: relative;
-    z-index: 1;
-  }
-  .eyebrow {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 0 24px;
-    color: var(--blue);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-  }
-  .eyebrow::before {
-    content: '';
-    width: 8px;
-    height: 8px;
-    border: 2px solid var(--accent);
-    border-radius: 50%;
-  }
-  .hero h1 {
-    max-width: 850px;
-    margin: 0;
-    font-family: var(--serif);
-    font-size: clamp(48px, 4.6vw, 60px);
-    font-weight: 500;
-    letter-spacing: -0.06em;
-    line-height: 0.98;
-  }
-  .hero h1 em { display: block; color: var(--blue); font-style: normal; font-weight: 500; }
-  .hero-intro {
-    max-width: 690px;
-    margin: clamp(30px, 4vw, 46px) 0 0;
-    color: var(--ink-soft);
-    font-size: clamp(17px, 1.55vw, 20px);
-    font-weight: 300;
-    line-height: 1.65;
-  }
-  .hero-intro strong { color: var(--ink); font-weight: 500; }
-  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 36px; }
-  .button-primary, .button-secondary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 48px;
-    padding: 12px 20px;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-decoration: none;
-    text-transform: uppercase;
-    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
-  }
-  .button-primary { background: var(--ink); color: var(--white); }
-  .button-primary::after { content: '↗'; margin-left: 12px; font-size: 15px; }
-  .button-secondary { border-bottom: 1px solid var(--ink); padding-inline: 0; }
-  .button-secondary::after { content: '↓'; margin-left: 12px; font-size: 15px; }
-  .button-primary:hover, .button-secondary:hover { transform: translateY(-2px); }
-
-  .portrait-wrap { width: min(100%, 330px); justify-self: end; position: relative; }
-  .portrait-frame { position: relative; overflow: hidden; background: var(--ink); aspect-ratio: 2 / 3; }
-  .portrait-frame img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    object-position: center 28%;
-    filter: saturate(0.78) contrast(1.03);
-  }
-  .portrait-frame::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, transparent 60%, rgba(16, 41, 77, 0.38));
-    pointer-events: none;
-  }
-  .portrait-note {
-    position: static;
-    width: 100%;
-    padding: 16px 0 0;
-    display: grid;
-    grid-template-columns: 72px 1fr;
-    gap: 18px;
-    align-items: baseline;
-  }
-  .portrait-note span {
-    display: block;
-    color: var(--muted);
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-  }
-  .portrait-note strong {
-    display: block;
-    margin-top: 0;
-    font-family: var(--serif);
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 1.25;
-  }
-  .portrait-caption {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    margin-top: 16px;
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-
-  .proof-bar { border-bottom: 1px solid var(--line); background: var(--white); }
-  .proof-inner { width: min(100%, var(--max)); margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); }
-  .proof-item {
-    min-height: 128px;
-    padding: 28px clamp(18px, 3vw, 36px);
-    border-left: 1px solid var(--line);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .proof-item:last-child { border-right: 1px solid var(--line); }
-  .proof-value { font-family: var(--serif); font-size: clamp(30px, 3.4vw, 44px); font-weight: 500; letter-spacing: -0.05em; line-height: 1; }
-  .proof-label { margin-top: 9px; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: 0.12em; line-height: 1.4; text-transform: uppercase; }
-
-  .section { padding: clamp(80px, 11vw, 148px) var(--gutter); }
-  .section-inner { width: min(100%, var(--max)); margin: 0 auto; }
-  .section-heading {
-    display: block;
-    max-width: 850px;
-    margin-bottom: clamp(48px, 7vw, 84px);
-  }
-  .section-index {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding-top: 9px;
-    color: var(--muted);
-    font-size: 10px;
-    font-weight: 600;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-  }
-  .section-index::before { content: ''; width: 28px; height: 1px; background: currentColor; }
-  .section-title { max-width: 820px; margin: 0; font-family: var(--serif); font-size: clamp(42px, 5.2vw, 64px); font-weight: 500; letter-spacing: -0.055em; line-height: 1.05; }
-  .section-title em { color: var(--blue); font-style: normal; font-weight: 500; }
-  .section-lede { max-width: 690px; margin: 22px 0 0; color: var(--ink-soft); font-size: clamp(16px, 1.5vw, 19px); font-weight: 300; }
-
-  .modes { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .mode-card { min-height: 390px; padding: clamp(28px, 4vw, 46px); position: relative; display: flex; flex-direction: column; }
-  .mode-card + .mode-card { border-left: 1px solid var(--line); }
-  .mode-number { color: var(--accent); font-family: var(--serif); font-size: 13px; font-style: normal; font-weight: 600; }
-  .mode-type { margin: 48px 0 14px; color: var(--blue); font-size: 10px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; }
-  .mode-card h3 { margin: 0; font-family: var(--serif); font-size: clamp(27px, 2.7vw, 35px); font-weight: 500; letter-spacing: -0.045em; line-height: 1.12; }
-  .mode-meta { margin-top: 10px; color: var(--muted); font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
-  .mode-card p { margin: 24px 0 0; color: var(--ink-soft); font-size: 14px; font-weight: 300; line-height: 1.75; }
-  .text-link {
-    display: inline-flex;
-    align-items: center;
-    align-self: flex-start;
-    gap: 9px;
-    margin-top: 24px;
-    padding-bottom: 3px;
-    border-bottom: 1px solid var(--ink);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-decoration: none;
-    text-transform: uppercase;
-  }
-  .text-link::after { content: '↗'; color: var(--accent); font-size: 14px; }
-
-  .outcomes { background: var(--navy); color: var(--white); position: relative; overflow: hidden; }
-  .outcomes::after {
-    content: 'JM';
-    position: absolute;
-    right: -0.08em;
-    bottom: -0.3em;
-    color: rgba(255, 255, 255, 0.025);
-    font-family: var(--serif);
-    font-size: min(46vw, 660px);
-    line-height: 1;
-    pointer-events: none;
-  }
-  .outcomes .section-heading, .outcomes-grid, .client-line { position: relative; z-index: 1; }
-  .outcomes .section-index { color: rgba(255,255,255,0.52); }
-  .outcomes .section-title { max-width: 900px; }
-  .outcomes .section-title em { color: #9bbbe1; }
-  .outcomes-grid { display: grid; grid-template-columns: repeat(2, 1fr); border-top: 1px solid var(--line-light); }
-  .outcome {
-    display: grid;
-    grid-template-columns: minmax(max-content, 0.36fr) 1fr;
-    gap: 24px;
-    padding: 38px 32px 38px 0;
-    border-bottom: 1px solid var(--line-light);
-  }
-  .outcome:nth-child(odd) { padding-right: clamp(24px, 5vw, 70px); border-right: 1px solid var(--line-light); }
-  .outcome:nth-child(even) { padding-left: clamp(24px, 5vw, 70px); }
-  .outcome strong { font-family: var(--serif); font-size: clamp(34px, 4.5vw, 54px); font-weight: 500; letter-spacing: -0.05em; line-height: 0.95; }
-  .outcome div { color: rgba(255,255,255,0.68); font-size: 13px; font-weight: 300; line-height: 1.65; }
-  .outcome div b { display: block; margin-bottom: 6px; color: var(--white); font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
-  .client-line { margin: 40px 0 0; color: rgba(255,255,255,0.48); font-size: 11px; font-weight: 500; letter-spacing: 0.11em; line-height: 1.8; text-transform: uppercase; }
-  .client-line span { color: var(--white); }
-
-  .journey { background: var(--white); }
-  .timeline { border-top: 1px solid var(--line); }
-  .timeline-item {
-    display: grid;
-    grid-template-columns: minmax(112px, 0.22fr) minmax(210px, 0.45fr) 1fr;
-    gap: clamp(18px, 4vw, 58px);
-    padding: 28px 0;
-    border-bottom: 1px solid var(--line);
-    align-items: start;
-  }
-  .timeline-date { color: var(--accent); font-family: var(--serif); font-size: 14px; font-style: normal; font-weight: 600; }
-  .timeline-role h3 { margin: 0; font-family: var(--serif); font-size: clamp(21px, 2.2vw, 27px); font-weight: 500; letter-spacing: -0.04em; line-height: 1.15; }
-  .timeline-role span { display: block; margin-top: 7px; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
-  .timeline-item p { max-width: 560px; margin: 0; color: var(--ink-soft); font-size: 14px; font-weight: 300; line-height: 1.72; }
-
-  .writing { background: var(--paper); }
-  .essay-list { border-top: 1px solid var(--line); }
-  .essay-row { display: grid; grid-template-columns: minmax(112px, 0.22fr) 1fr; gap: clamp(18px, 4vw, 58px); padding: 28px 0; border-bottom: 1px solid var(--line); align-items: start; }
-  .essay-row h3 { max-width: 690px; margin: 0; font-family: var(--serif); font-size: clamp(22px, 2.4vw, 30px); font-weight: 500; letter-spacing: -0.04em; line-height: 1.15; }
-  .essay-row h3 a { text-decoration: none; transition: color 0.2s ease; }
-  .essay-row h3 a:hover { color: var(--accent); }
-  .essay-row p { max-width: 690px; margin: 10px 0 0; color: var(--ink-soft); font-size: 14px; font-weight: 300; line-height: 1.72; }
-  .writing .text-link { margin-top: 34px; }
-  .text-link.is-internal::after { content: '→'; }
-
-  .studio { background: var(--paper-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .studio-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.78fr); gap: clamp(40px, 7vw, 90px); align-items: center; }
-  .studio-collage {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 315px 230px;
-    gap: 10px;
-    min-height: 0;
-  }
-  .studio-photo { margin: 0; overflow: hidden; background: var(--ink); }
-  .studio-photo:first-child { grid-column: 1 / 3; }
-  .studio-photo img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform 0.55s cubic-bezier(.2,.75,.3,1); }
-  .studio-photo:first-child img { object-position: center; }
-  .studio-photo:nth-child(2) img { object-position: center 48%; }
-  .studio-photo:nth-child(3) img { object-position: center 54%; }
-  .studio-photo:hover img { transform: scale(1.025); }
-  .studio-copy .eyebrow { margin-bottom: 22px; }
-  .studio-copy h2 { margin: 0; font-family: var(--serif); font-size: clamp(40px, 5vw, 62px); font-weight: 500; letter-spacing: -0.055em; line-height: 1.04; }
-  .studio-copy h2 em { color: var(--accent); font-style: normal; font-weight: 500; }
-  .studio-quote { margin: 30px 0 0; padding-left: 20px; border-left: 2px solid var(--accent); font-family: var(--serif); font-size: clamp(19px, 2vw, 25px); font-weight: 400; letter-spacing: -0.02em; line-height: 1.45; }
-  .studio-copy p:not(.eyebrow):not(.studio-quote) { margin: 25px 0 0; color: var(--ink-soft); font-size: 15px; font-weight: 300; line-height: 1.8; }
-  .studio-copy .text-link { margin-top: 30px; }
-
-  .contact { background: var(--paper); }
-  .contact-card {
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.6fr);
-    gap: clamp(40px, 8vw, 110px);
-    padding: clamp(48px, 7vw, 88px);
-    background: var(--ink);
-    color: var(--white);
-    position: relative;
-    overflow: hidden;
-  }
-  .contact-card::before {
-    content: '';
-    position: absolute;
-    width: 320px;
-    height: 320px;
-    right: -140px;
-    top: -160px;
-    border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 50%;
-  }
-  .contact-card .eyebrow { color: #a9c0df; }
-  .contact-card h2 { max-width: 730px; margin: 0; font-family: var(--serif); font-size: clamp(40px, 5.2vw, 64px); font-weight: 500; letter-spacing: -0.055em; line-height: 1.05; }
-  .contact-card h2 em { color: #a9c0df; font-style: normal; font-weight: 500; }
-  .contact-aside { align-self: center; position: relative; z-index: 1; }
-  .contact-aside p { margin: 0 0 26px; color: rgba(255,255,255,0.66); font-size: 14px; font-weight: 300; line-height: 1.75; }
-  .contact-email { display: inline-flex; align-items: center; gap: 12px; padding-bottom: 5px; border-bottom: 1px solid rgba(255,255,255,0.7); color: var(--white); font-size: clamp(15px, 1.7vw, 19px); text-decoration: none; }
-  .contact-email::after { content: '↗'; color: var(--accent); }
-
-  footer { padding: 28px var(--gutter); background: var(--ink); color: var(--white); border-top: 1px solid rgba(255,255,255,0.13); }
-  .footer-inner { width: min(100%, var(--max)); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-  .footer-copy { color: rgba(255,255,255,0.42); font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
-  .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
-  .footer-links a { color: rgba(255,255,255,0.62); font-size: 10px; font-weight: 600; letter-spacing: 0.09em; text-decoration: none; text-transform: uppercase; }
-  .footer-links a:hover { color: var(--white); }
-
-  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.65s ease, transform 0.65s ease; }
-  .reveal.is-visible { opacity: 1; transform: none; }
+  h1, h2, p { margin: 0; }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
-  @media (max-width: 900px) {
-    .site-nav { background: var(--paper); backdrop-filter: none; }
-    .nav-toggle { display: block; }
-    .nav-menu {
-      position: fixed;
-      inset: var(--nav-h) 0 0;
-      display: flex;
-      flex-direction: column;
-      align-items: stretch;
-      gap: 0;
-      padding: 28px var(--gutter) 50px;
-      background: var(--paper);
-      transform: translateY(-110%);
-      opacity: 0;
-      visibility: hidden;
-      transition: transform 0.28s ease, opacity 0.22s ease, visibility 0.28s;
-    }
-    .nav-menu.is-open { transform: none; opacity: 1; visibility: visible; }
-    .nav-menu > a { padding: 18px 0; border-bottom: 1px solid var(--line); font-family: var(--serif); font-size: 24px; font-weight: 500; letter-spacing: -0.03em; text-transform: none; }
-    .nav-contact { margin-top: 22px; padding: 15px 18px !important; border: 1px solid var(--ink) !important; font-family: var(--sans) !important; font-size: 11px !important; font-weight: 600 !important; letter-spacing: 0.1em !important; text-align: center; text-transform: uppercase !important; }
-    .hero { min-height: auto; }
-    .hero-inner { grid-template-columns: 1fr; }
-    .portrait-wrap { width: min(72vw, 390px); justify-self: start; margin-left: 0; }
-    .modes { grid-template-columns: 1fr; }
-    .mode-card { min-height: 0; }
-    .mode-card + .mode-card { border-left: 0; border-top: 1px solid var(--line); }
-    .outcome { grid-template-columns: minmax(110px, max-content) 1fr; }
-    .studio-grid { grid-template-columns: 1fr; }
-    .studio-collage { min-height: 0; }
+  #room { position: fixed; inset: 0; overflow: hidden; background: var(--room); touch-action: pan-y; }
+  #room.pannable { cursor: grab; } #room.dragging { cursor: grabbing; }
+  #stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+  #desk { display: block; width: 100%; height: 100%; -webkit-user-drag: none; user-select: none; }
+  .clip { position: absolute; pointer-events: none;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent), linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent), linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
+    mask-composite: intersect; }
+  #move { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+  .door { position: absolute; margin: 0; padding: 0; border: 0; background: transparent; cursor: zoom-in; border-radius: 8px; }
+  .inside .door, .inside .tag { pointer-events: none; }
+  /* inside a door, anywhere but the card brings the camera back out */
+  #room.inside { cursor: zoom-out; }
+  #room.inside #card, #room.inside #back { cursor: auto; }
+  #room.loupe .door, #room.loupe.inside { cursor: none; }
+  #room.loupe.inside #card, #room.loupe.inside #back { cursor: auto; }
+
+  /* the glass that follows a mouse: a plus over a door, a minus once inside */
+  #loupe { position: fixed; left: 0; top: 0; z-index: 9; width: 28px; height: 28px; margin: -12px 0 0 -12px; pointer-events: none; opacity: 0; transition: opacity .18s ease; will-change: transform; }
+  #loupe svg { display: block; width: 100%; height: 100%; overflow: visible; transform: scale(.72); transform-origin: 24px 24px; transition: transform .28s cubic-bezier(.2, .75, .3, 1); filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .7)); }
+  #loupe.on { opacity: 1; } #loupe.on svg { transform: none; }
+  #loupe circle { fill: rgba(10, 16, 30, .5); stroke: #fff; stroke-width: 2.6; }
+  #loupe path { fill: none; stroke: #fff; stroke-width: 2.8; stroke-linecap: round; }
+  #loupe .handle { stroke-width: 5.2; }
+  #loupe .up { transform-origin: 24px 24px; transition: transform .25s ease; }
+  #loupe.minus .up { transform: scaleY(0); }
+
+  /* a door's name, written beside it on the desk (under it, or over it where something else lies below): always there, fuller when the door is looked at */
+  .tag { position: absolute; transform: translate(-50%, 0) scale(var(--tag, 1)); transform-origin: 50% 0; display: grid; justify-items: center; gap: 5px; pointer-events: none; white-space: nowrap;
+    text-align: center; transition: opacity .4s ease; }
+  .tag b { display: inline-flex; align-items: center; gap: 9px; padding: 7px 13px; font-size: 13px; font-weight: 600; letter-spacing: 0.11em; text-transform: uppercase;
+    background: var(--veil); border: 1px solid var(--line); border-radius: 2px; transition: background .3s ease, border-color .3s ease; }
+  .tag b::before { content: ''; width: 6px; height: 6px; border-radius: 50%; border: 1.5px solid var(--accent); transition: background .3s ease; }
+  .tag span { font-size: 13.5px; font-weight: 400; color: var(--ink); opacity: 0; transform: translateY(-4px); transition: opacity .3s ease, transform .3s ease;
+    padding: 3px 10px; background: var(--veil); border-radius: 2px; }
+  .tag.on b { background: rgba(10, 16, 30, 0.92); border-color: rgba(255, 255, 255, 0.5); } .tag.on b::before { background: var(--accent); }
+  .tag.on span { opacity: 1; transform: none; }
+  .tag.above { transform: translate(-50%, -100%) scale(var(--tag, 1)); transform-origin: 50% 100%; } .tag.above b { order: 2; } .tag.above span { transform: translateY(4px); } .tag.above.on span { transform: none; }
+  .inside .tag { opacity: 0; }
+
+  /* the words that guide: who, what, and what to do */
+  #title { position: absolute; left: var(--gut); top: var(--top); max-width: min(560px, calc(100% - 40px)); transition: opacity .5s ease; text-shadow: 0 1px 18px rgba(6, 10, 20, .55); }
+  #title h1 { font-size: clamp(26px, 3vw, 40px); font-weight: 500; letter-spacing: -0.05em; line-height: 1.02; }
+  #title p { margin-top: 10px; font-size: clamp(15px, 1.4vw, 19px); font-weight: 300; color: var(--ink-soft); }
+  #guide { position: absolute; left: 50%; bottom: var(--bottom); transform: translateX(-50%); display: flex; align-items: center; gap: 12px; width: max-content; max-width: calc(100% - 40px);
+    padding: 11px 18px; background: var(--veil); border: 1px solid var(--line); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-align: center; transition: opacity .6s ease; }
+  #guide::before { content: ''; flex: none; width: 22px; height: 1px; background: var(--accent); }
+  #guide.gone { opacity: 0; }
+  .inside #title, .inside #guide { opacity: 0; pointer-events: none; }
+
+  /* a window much narrower than the desk (a phone held upright) shows one thing at a time: its name and the way in on a bar, the five names under it */
+  #stops { position: absolute; left: 0; right: 0; bottom: 0; display: none; padding: 0 var(--gut-r) var(--bottom) var(--gut); transition: opacity .5s ease; }
+  #room.stops #stops { display: block; }
+  #room.stops .tag, #room.stops #guide { display: none; }
+  .inside #stops { opacity: 0; pointer-events: none; }
+  #stops button { margin: 0; border-radius: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  #stops .now { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 14px 14px 16px; text-align: left; background: var(--card); border: 1px solid var(--line); }
+  #stops .now b { display: block; font-size: 19px; font-weight: 500; letter-spacing: -0.03em; }
+  #stops .now .what { display: block; min-width: 0; } #stops .now .what span { display: block; margin-top: 3px; font-size: 13.5px; font-weight: 300; color: var(--ink-soft); }
+  #stops .now i { flex: none; font-style: normal; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 10px 13px; border: 1px solid rgba(255, 255, 255, 0.55); }
+  #stops .now i::after { content: ' \2192'; color: var(--accent); }
+  #stops .tabs { display: flex; background: rgba(10, 16, 30, 0.86); border: 1px solid var(--line); border-top: 0; }
+  #stops .tabs button { flex: 1 1 auto; padding: 13px 2px 12px; border: 0; background: transparent; font-size: 10.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; box-shadow: inset 0 2px 0 transparent; transition: color .25s ease, box-shadow .25s ease; }
+  #stops .tabs button[aria-current="true"] { color: var(--ink); box-shadow: inset 0 2px 0 var(--accent); }
+
+  .chip { padding: 10px 16px; border: 1px solid var(--line); background: var(--veil); font-size: 12px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; }
+  #card a { display: inline-flex; gap: 8px; align-items: center; text-decoration: none; }
+  #card a::after { content: '\2197'; color: var(--accent); font-size: 1.15em; }
+  #back { position: absolute; left: var(--gut); top: var(--top); cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .4s ease; }
+  #back.on { opacity: 1; pointer-events: auto; }
+  #back::before { content: '\2190'; margin-right: 10px; color: var(--accent); }
+
+  /* what a door holds: one message, the facts, and where to go from here */
+  #card { position: absolute; left: 0; bottom: 0; width: min(500px, 100%); max-height: 100%; overflow-y: auto; padding: 76px var(--gut-r) var(--bottom) var(--gut);
+    opacity: 0; transform: translateY(14px); pointer-events: none; transition: opacity .5s ease, transform .5s ease; scrollbar-width: none; }
+  #card::-webkit-scrollbar { display: none; }
+  #card.on { opacity: 1; transform: none; pointer-events: auto; }
+  #card .inner { padding: 26px 26px 22px; background: var(--card); border: 1px solid var(--line); }
+  #card .eyebrow { margin-bottom: 14px; font-size: 11px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); }
+  #card h2 { font-size: clamp(26px, 3.4vw, 36px); font-weight: 500; letter-spacing: -0.05em; line-height: 1.06; text-wrap: balance; }
+  #card p.body { margin-top: 14px; font-size: 15px; font-weight: 300; line-height: 1.65; color: var(--ink-soft); }
+  #card dl { margin: 20px 0 0; border-top: 1px solid var(--line); }
+  #card dl div { display: grid; grid-template-columns: 34% 1fr; gap: 14px; padding: 9px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.10); font-size: 13.5px; line-height: 1.45; }
+  #card dt { font-weight: 600; } #card dd { margin: 0; font-weight: 300; color: var(--ink-soft); }
+  #card .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 20px; }
+  #card a { font-size: 12px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; padding: 0 0 4px; border-bottom: 1px solid var(--line); transition: border-color .2s ease, background .2s ease; }
+  #card a:hover { border-bottom-color: var(--ink); }
+  #card a.first { padding: 11px 15px; border: 1px solid rgba(255, 255, 255, 0.55); }
+  #card a.first:hover { background: rgba(255, 255, 255, 0.10); border-color: var(--ink); }
+  #card .out { margin-top: 18px; font-size: 12px; font-weight: 400; color: var(--ink-soft); opacity: .75; }
+
+  #wait { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); opacity: 0; transition: transform .2s linear, opacity .3s ease .25s; }
+  #wait.on { opacity: 1; }
+
+  /* before the room: its pictures arriving */
+  #loader { position: absolute; inset: 0; display: grid; place-items: center; background: var(--room); transition: opacity 1.1s ease; }
+  #loader.gone { opacity: 0; pointer-events: none; }
+  #loader .box { width: min(360px, calc(100% - 48px)); display: grid; gap: 14px; }
+  #loader h1 { font-size: 28px; font-weight: 500; letter-spacing: -0.05em; }
+  #loader p { font-size: 15px; font-weight: 300; color: var(--ink-soft); }
+  #loader .bar { height: 1px; background: var(--line); margin-top: 10px; }
+  #loader .bar i { display: block; height: 100%; background: var(--ink); transform-origin: 0 50%; transform: scaleX(0); transition: transform .25s ease; }
+  #loader .pct { display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+  @media (max-width: 560px) {
+    #card { width: 100%; padding: 0; }
+    #card .inner { padding: 18px var(--gut-r) calc(var(--bottom) - 4px) var(--gut); background: #0b1120; border-width: 1px 0 0; } #card .eyebrow { margin-bottom: 10px; } #card h2 { font-size: 25px; }
+    #card p.body { margin-top: 10px; font-size: 13.5px; line-height: 1.55; }
+    #card dl { margin-top: 14px; } #card dl div { grid-template-columns: 38% 1fr; gap: 10px; font-size: 12.5px; padding: 6px 0; }
+    #card .links { margin-top: 14px; gap: 10px 20px; } #card a.first { padding: 9px 13px; } #card .out { margin-top: 12px; }
   }
-  @media (max-width: 680px) {
-    :root { --nav-h: 64px; }
-    .nav-brand { font-size: 16px; }
-    .nav-monogram { width: 29px; height: 29px; }
-    .hero { padding-top: calc(var(--nav-h) + 54px); }
-    .hero h1 { font-size: clamp(43px, 12.5vw, 58px); }
-    .hero::before { width: 96vw; right: -55vw; top: 14%; }
-    .portrait-wrap { width: 100%; max-width: 350px; margin-left: 0; }
-    .portrait-note { width: 100%; padding-top: 14px; }
-    .proof-inner { grid-template-columns: repeat(2, 1fr); }
-    .proof-item { min-height: 112px; border-bottom: 1px solid var(--line); }
-    .proof-item:nth-child(even) { border-right: 1px solid var(--line); }
-    .section-heading { margin-bottom: 44px; }
-    .section-title { font-size: clamp(36px, 10.5vw, 48px); }
-    .mode-card { min-height: 0; }
-    .mode-type { margin-top: 34px; }
-    .outcomes-grid { grid-template-columns: 1fr; }
-    .outcome, .outcome:nth-child(odd), .outcome:nth-child(even) { padding: 27px 0; border-right: 0; }
-    .timeline-item { grid-template-columns: 1fr; gap: 9px; padding: 25px 0; }
-    .timeline-role span { margin-bottom: 7px; }
-    .essay-row { grid-template-columns: 1fr; gap: 9px; padding: 25px 0; }
-    .studio-collage { grid-template-columns: 1fr 1fr; grid-template-rows: 210px 200px; min-height: auto; }
-    .studio-photo:first-child { grid-column: 1 / 3; }
-    .contact-card { grid-template-columns: 1fr; padding: 38px 28px; }
-    .contact-aside { margin-top: 8px; }
-    .footer-inner { align-items: flex-start; flex-direction: column; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
-    .reveal { opacity: 1; transform: none; }
-  }
+  @media (max-height: 480px) { #title h1 { font-size: 22px; } #title p { margin-top: 5px; font-size: 13.5px; } }
+  @media (prefers-reduced-motion: reduce) { #card, .tag, .tag span, #back, #loader, #title, #guide, #stops, #stops .tabs button, #loupe, #loupe svg, #loupe .up { transition: none; } }
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-
-<nav class="site-nav" aria-label="Primary navigation">
-  <a class="nav-brand" href="#top" aria-label="Jordan Monnet — home">
-    <span class="nav-monogram" aria-hidden="true">JM</span>
-    <span>Jordan Monnet</span>
-  </a>
-  <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><span aria-hidden="true"></span></button>
-  <div class="nav-menu" id="nav-menu">
-    <a href="#work">Current work</a>
-    <a href="#journey">Journey</a>
-    <a href="#writing">Journal</a>
-    <a href="#studio">Studio Monjo</a>
-    <a class="nav-contact" href="https://www.linkedin.com/in/jordan-monnet-65123028/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+<div id="room">
+  <div id="stage">
+    <img id="desk" alt="A desk seen from above: a magnetic-tweezers rig, a laptop, an ink drawing of two birds with a box of watercolours, two hand-sewn notebooks beside a lamp, and business cards in a brass holder." draggable="false">
+    <canvas id="move" aria-hidden="true"></canvas>
   </div>
-</nav>
-
-<main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow reveal">Investor and founder · Seoul</p>
-        <h1 id="hero-title" class="reveal">I build and back <em>technology companies across Asia and Europe.</em></h1>
-        <p class="hero-intro reveal">I’m Jordan Monnet, a physicist turned founder and investor. I have built AI companies and co-created a venture fund, and much of what I do is help technical teams cross markets.</p>
-        <div class="hero-actions reveal">
-          <a class="button-primary" href="https://www.linkedin.com/in/jordan-monnet-65123028/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
-          <a class="button-secondary" href="#work">See current work</a>
-        </div>
-      </div>
-      <div class="portrait-wrap reveal">
-        <div class="portrait-frame">
-          <img src="media/profile-photo.jpg" alt="Jordan Monnet speaking during a panel discussion" width="720" height="1080" fetchpriority="high">
-        </div>
-        <div class="portrait-note"><span>Based in</span><strong>Seoul, working across Asia &amp; Europe</strong></div>
-        <div class="portrait-caption"><span>Investor / operator</span><span>PhD, Biophysics</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="proof-bar" aria-label="Selected career figures">
-    <div class="proof-inner">
-      <div class="proof-item"><div class="proof-value">15+</div><div class="proof-label">Years in technology and capital</div></div>
-      <div class="proof-item"><div class="proof-value">$35M</div><div class="proof-label">Venture fund co-created</div></div>
-      <div class="proof-item"><div class="proof-value">24</div><div class="proof-label">Early-stage companies backed</div></div>
-      <div class="proof-item"><div class="proof-value">2</div><div class="proof-label">AI companies co-founded</div></div>
-    </div>
-  </section>
-
-  <section class="section" id="work" aria-labelledby="work-title">
-    <div class="section-inner">
-      <div class="section-heading">
-        <div class="section-index reveal">01 · Current work</div>
-        <div>
-          <h2 class="section-title reveal" id="work-title">Three kinds of work.</h2>
-          <p class="section-lede reveal">Most weeks hold all three: the fund, the founders I advise, and a few hours at the bench.</p>
-        </div>
-      </div>
-      <div class="modes">
-        <article class="mode-card reveal">
-          <span class="mode-number">01</span>
-          <div class="mode-type">Capital</div>
-          <h3>Ignite Innovation</h3>
-          <div class="mode-meta">Founding Partner · 2021–present</div>
-          <a class="text-link" href="https://igniteinnovation.com/" target="_blank" rel="noopener noreferrer">Visit Ignite</a>
-        </article>
-        <article class="mode-card reveal">
-          <span class="mode-number">02</span>
-          <div class="mode-type">Advisory</div>
-          <h3>Venture advisory</h3>
-          <div class="mode-meta">HEC Paris Incubator · 2026–present</div>
-          <p>I work with South Korean and Japanese startups going abroad: positioning, first customers, fundraising, and the week-to-week choices after that.</p>
-        </article>
-        <article class="mode-card reveal">
-          <span class="mode-number">03</span>
-          <div class="mode-type">Craft</div>
-          <h3>Studio Monjo</h3>
-          <div class="mode-meta">Founder &amp; maker · Seoul</div>
-          <p>A French writing house in Seoul making hand-bound notebooks and running small workshops. I do it all myself, from ordering paper to stitching to answering customers.</p>
-          <a class="text-link" href="https://studiomonjo.com/en/" target="_blank" rel="noopener noreferrer">Visit the studio</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section outcomes" aria-labelledby="outcomes-title">
-    <div class="section-inner">
-      <div class="section-heading">
-        <div class="section-index reveal">02 · Selected outcomes</div>
-        <h2 class="section-title reveal" id="outcomes-title">What came of it.</h2>
-      </div>
-      <div class="outcomes-grid">
-        <div class="outcome reveal"><strong>$35M</strong><div><b>Fund co-created</b>Strategy, operating model, investment process and team, raised from international LPs.</div></div>
-        <div class="outcome reveal"><strong>2 + 3</strong><div><b>Unicorns and acquisitions</b>In the Ignite portfolio, across AI infrastructure, semiconductors, digital health and robotics.</div></div>
-        <div class="outcome reveal"><strong>2 exits</strong><div><b>Karakul, 2019 · nr2, 2025</b>Co-founded both and led them through a sale and a merger, with teams split between Europe and Asia.</div></div>
-        <div class="outcome reveal"><strong>6 yrs</strong><div><b>Building nr2</b>Led the AI company from first idea to international operation, then integrated its technology and workflows into Ignite in 2025.</div></div>
-      </div>
-      <p class="client-line reveal">Clients and partners along the way · <span>Google · Microsoft · L’Oréal · Pernod Ricard · World Economic Forum · KEPCO</span></p>
-    </div>
-  </section>
-
-  <section class="section journey" id="journey" aria-labelledby="journey-title">
-    <div class="section-inner">
-      <div class="section-heading">
-        <div class="section-index reveal">03 · Journey</div>
-        <div>
-          <h2 class="section-title reveal" id="journey-title">From physics <em>to venture capital.</em></h2>
-          <p class="section-lede reveal">My path has crossed research, consulting, private equity, entrepreneurship and venture capital in France, Germany, China, the UK and South Korea.</p>
-        </div>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2026–now</div>
-          <div class="timeline-role"><h3>Venture Advisor &amp; Mentor</h3><span>HEC Paris Incubator · Selected work with PEN Ventures Korea</span></div>
-          <p>Helping founders enter new markets: positioning, first customers, investor conversations and the numbers to watch.</p>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2021–now</div>
-          <div class="timeline-role"><h3>Founding Partner</h3><span>Ignite Innovation Fund · Seoul</span></div>
-          <p>Co-created the fund and built its portfolio of early-stage technology companies, mostly in South Korea.</p>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2019–2025</div>
-          <div class="timeline-role"><h3>Co-founder &amp; CEO</h3><span>nr2 · London / Seoul</span></div>
-          <p>We built AI for research and decision workflows, between London and Seoul. I led product and technology and, as the CEO, most of everything else.</p>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2018–2019</div>
-          <div class="timeline-role"><h3>Co-founder &amp; CPO</h3><span>Karakul · Beijing / Paris / London</span></div>
-          <p>Led product and technology until the company was sold in February 2019.</p>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2015–2018</div>
-          <div class="timeline-role"><h3>Consulting &amp; Private Equity</h3><span>Cylad / Euro Sino Invest</span></div>
-          <p>Strategy and operations projects for technology companies at Cylad, then market entry and partnerships for European deep-tech companies going into China.</p>
-        </article>
-        <article class="timeline-item reveal">
-          <div class="timeline-date">2011–2014</div>
-          <div class="timeline-role"><h3>Researcher in Biophysics</h3><span>Institut Jacques Monod, CNRS · Paris</span></div>
-          <p>Studied DNA repair and led international research projects. Five peer-reviewed papers, nine conferences, 360 hours of teaching.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section writing" id="writing" aria-labelledby="writing-title">
-    <div class="section-inner">
-      <div class="section-heading">
-        <div class="section-index reveal">04 · Journal</div>
-        <div>
-          <h2 class="section-title reveal" id="writing-title">Occasional entries.</h2>
-        </div>
-      </div>
-      <div class="essay-list">
-        <!-- writing:list -->
-        <article class="essay-row reveal">
-          <div class="timeline-date"><time datetime="2026-10-19">19 October 2026</time></div>
-          <div><h3><a href="/writing/what-should-we-work-on/">What should we work on?</a></h3><p>An agent 3D-printed the alignment tools for my paper cutter, and a stronger model tuned the models on my desk. What is left for us, for entrepreneurs, for investors?</p></div>
-        </article>
-        <!-- /writing:list -->
-      </div>
-      <a class="text-link is-internal reveal" href="/writing/">All entries</a>
-    </div>
-  </section>
-
-  <section class="section studio" id="studio" aria-labelledby="studio-title">
-    <div class="section-inner studio-grid">
-      <div class="studio-collage reveal" aria-label="Selected work from Studio Monjo">
-        <figure class="studio-photo"><img src="media/studio-monjo-workbench.jpg" alt="Studio Monjo hand-bound notebook editions arranged across the cutting table" width="1200" height="630" loading="lazy"></figure>
-        <figure class="studio-photo"><img src="media/studio-monjo-creasing.jpg" alt="Jordan creasing a notebook cover by hand at the Studio Monjo workbench" width="1080" height="1350" loading="lazy"></figure>
-        <figure class="studio-photo"><img src="media/studio-monjo-stitching.jpg" alt="Close view of a Studio Monjo notebook bound with red thread" width="1365" height="2048" loading="lazy"></figure>
-      </div>
-      <div class="studio-copy">
-        <p class="eyebrow reveal">Studio Monjo · Seoul</p>
-        <h2 class="reveal" id="studio-title">Notebooks, by hand.</h2>
-        <p class="reveal">I started Studio Monjo after years of building AI products, wanting to make something with my hands. Each notebook is cut, folded and stitched on the bench in these photos. It’s also the smallest business I run, which is the point: I can see every decision land, from a price change to a new paper.</p>
-        <a class="text-link reveal" href="https://studiomonjo.com/en/" target="_blank" rel="noopener noreferrer">Visit Studio Monjo</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contact" id="contact" aria-labelledby="contact-title">
-    <div class="section-inner">
-      <div class="contact-card">
-        <div>
-          <p class="eyebrow reveal">Get in touch</p>
-          <h2 class="reveal" id="contact-title">Working on something <em>between Asia and Europe?</em></h2>
-        </div>
-        <div class="contact-aside reveal">
-          <p>I advise a small number of founders and investors at a time, mostly on entering a new market. The quickest way to reach me is a message on LinkedIn.</p>
-          <a class="contact-email" href="https://www.linkedin.com/in/jordan-monnet-65123028/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="footer-inner">
-    <div class="footer-copy">© <span id="year">2026</span> Jordan Monnet · Seoul</div>
-    <div class="footer-links">
-      <a href="https://www.linkedin.com/in/jordan-monnet-65123028/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-      <a href="https://www.instagram.com/jmonnet/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-      <a href="https://studiomonjo.com/en/" target="_blank" rel="noopener noreferrer">Studio Monjo ↗</a>
+  <header id="title">
+    <h1>Jordan Monnet</h1>
+    <p>Physicist, AI founder, artist. A maker above all.</p>
+  </header>
+  <p id="guide">Five things on the desk. Choose one.</p>
+  <nav id="stops" aria-label="The five things on the desk">
+    <button class="now" type="button"><span class="what"><b></b><span></span></span><i>Open</i></button>
+    <div class="tabs"></div>
+  </nav>
+  <button id="back" class="chip" type="button">Back to the desk</button>
+  <section id="card" aria-live="polite"><div class="inner"><p class="eyebrow"></p><h2></h2><p class="body"></p><dl></dl><div class="links"></div><p class="out"></p></div></section>
+  <div id="loupe" aria-hidden="true"><svg viewBox="0 0 56 56"><circle cx="24" cy="24" r="17"/><path class="handle" d="M38 38 L50 50"/><path d="M15.5 24h17"/><path class="up" d="M24 15.5v17"/></svg></div>
+  <div id="wait" aria-hidden="true"></div>
+  <div id="loader" role="status">
+    <div class="box">
+      <h1>Jordan Monnet</h1>
+      <p>Physicist, AI founder, artist. A maker above all.</p>
+      <div class="bar"><i></i></div>
+      <div class="pct"><span>Setting the desk</span><span id="pct">0%</span></div>
     </div>
   </div>
-</footer>
+</div>
 
 <script>
 (function () {
-  var toggle = document.getElementById('nav-toggle');
-  var menu = document.getElementById('nav-menu');
-  function closeMenu() {
-    if (!toggle || !menu) return;
-    menu.classList.remove('is-open');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open menu');
-    document.body.classList.remove('nav-open');
+  var META = {"width": 1920, "height": 1200, "steps": 24, "notebook": {"box": [1086, 587, 531, 376], "label": [1427, 926], "centre": 0.7043, "close_centre": 0.6467}, "drawing": {"box": [457, 732, 740, 255], "label": [706, 949], "centre": 0.4311, "close_centre": 0.6091}, "rig": {"box": [142, 181, 657, 667], "label": [520, 784], "centre": 0.2451, "close_centre": 0.6642}, "laptop": {"box": [653, 283, 643, 528], "label": [945, 755], "centre": 0.5079, "close_centre": 0.5715}, "cards": {"box": [1533, 622, 264, 208], "label": [1652, 812], "centre": 0.8673, "close_centre": 0.6384}, "move": 56, "bytes": {"desk": 282518, "notebook": 667380, "drawing": 669614, "rig": 1213051, "laptop": 1100941, "cards": 247720}, "pics": "desk/"};
+  var W = META.width, H = META.height, N = META.steps, M = META.move, PICS = META.pics || '';      // PICS: the folder the pictures are in, when it is not the page's own
+  // What each door says: one message, the facts, and where to go from here. `at` puts a door's name somewhere other than under it.
+  // `focus` is the point of the close view (across, down) that a phone keeps in sight: it shows a third of the picture's width, and its lower half is under the card.
+  var LINKEDIN = 'https://www.linkedin.com/in/jordan-monnet-65123028/';
+  var DOORS = [
+    { id: 'notebook', name: 'Studio Monjo', hint: 'Notebooks, by hand', seconds: 0.8, focus: [0.75, 0.52],     // on a phone, look at the written page
+      eyebrow: 'Studio Monjo · Seoul', title: 'Notebooks, by hand.',
+      body: 'A French writing house in Seoul. I started it after years of building AI products, wanting to make something with my hands. Each notebook is cut, folded and stitched on the bench: a space to think with yourself.',
+      facts: [['Makes', 'Hand-bound notebooks'], ['Runs', 'Small workshops']],
+      links: [['Visit Studio Monjo', 'https://studiomonjo.com/en/'], ['Instagram', 'https://www.instagram.com/studio.monjo/']] },
+    { id: 'drawing', name: 'Art', hint: 'Ink, watercolour, photography', seconds: 1.5, focus: [0.62, 0.50],
+      eyebrow: 'Art', title: 'Ink, watercolour, photography.',
+      body: 'Robey came out of these drawings: a small robot discovering our world. Every place he visits becomes a notebook.',
+      facts: [['Robey', 'The illustrated line at Studio Monjo'], ['Photography', 'Fujifilm Photo Festa, KOTE, Seoul · 2023'], ['Illustration', 'Illustration Korea, Incheon · 2026'], ['Next', 'Seoul Illustration Fair, COEX · 24–27 December 2026']],
+      links: [['Follow on Instagram', 'https://www.instagram.com/jmonnet/'], ['Meet Robey', 'https://studiomonjo.com/en/robey/']] },
+    { id: 'rig', name: 'Research', hint: 'PhD in Biophysics', seconds: 0.9, focus: [0.63, 0.45],
+      eyebrow: 'Research', title: 'A physicist first.',
+      body: 'I studied DNA repair at the Institut Jacques Monod, on magnetic tweezers like the ones on this desk, and led international research projects.',
+      facts: [['PhD in Biophysics', 'CRI Paris and Université Sorbonne Paris Cité · 2014'], ['Researcher', 'Institut Jacques Monod, CNRS · 2011–2014'], ['Published', 'Five peer-reviewed papers, nine conferences'], ['Taught', '360 hours of data science and modelling']],
+      links: [['Google Scholar', 'https://scholar.google.com/citations?user=50RCOaoAAAAJ'], ['Thesis', 'https://theses.fr/2014PA077202'], ['LinkedIn', LINKEDIN]] },
+    { id: 'laptop', name: 'AI', hint: 'Two AI companies', seconds: 0.9, at: [1014, 322, 'above'], focus: [0.66, 0.30],
+      eyebrow: 'AI', title: 'I build AI products.',
+      body: 'I co-founded two AI companies and led product and technology at both. At nr2 we built AI for research and decision workflows, moving from our own machine-learning models to open-weight LLMs.',
+      facts: [['nr2', 'Co-founder & CEO · 2019–2025'], ['Karakul', 'Co-founder & CPO · sold in 2019'], ['Clients', 'L’Oréal, Pernod Ricard, World Economic Forum, KEPCO'], ['Recognised', 'French Tech F2 · 40 under 40 in France–China AI']],
+      links: [['Message me on LinkedIn', LINKEDIN]] },
+    { id: 'cards', name: 'Investing', hint: 'A fund and advisory', seconds: 0.7, at: [1700, 822], focus: [0.65, 0.31],
+      eyebrow: 'Investing', title: 'I back and advise founders.',
+      body: 'I co-created Ignite Innovation and built its portfolio of early-stage technology companies, mostly in South Korea. I also work with South Korean and Japanese startups going abroad.',
+      facts: [['Ignite Innovation', 'Founding Partner · 2021\u2013now'], ['The fund', '$35M, 24 early-stage companies backed'], ['Portfolio', 'Two unicorns and three acquisitions'], ['HEC Paris Incubator', 'Venture Advisor · 2026\u2013now']],
+      links: [['Visit Ignite', 'https://igniteinnovation.com/'], ['Message me on LinkedIn', LINKEDIN]] }
+  ];
+  var room = document.getElementById('room'), stage = document.getElementById('stage'), desk = document.getElementById('desk');
+  var card = document.getElementById('card'), back = document.getElementById('back'), wait = document.getElementById('wait'), guide = document.getElementById('guide');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function two(k) { return (k < 10 ? '0' : '') + k; }
+
+  // ---- the picture always fills the window. Where the window is narrower than the picture, the visitor looks round by dragging.
+  stage.style.width = W + 'px'; stage.style.height = H + 'px';
+  //      On a small screen the card is a sheet over the lower part of the window: the picture is lifted, so that what was chosen stays in view above it.
+  var S = 1, pan = 0.5, slack = 0, panAnim = null, lift = 0, liftAnim = null, stops = false, at = 0, open = false;
+  function place() {
+    var vw = room.clientWidth, vh = room.clientHeight;
+    S = Math.max(vw / W, vh / H); slack = Math.max(0, W * S - vw);
+    stage.style.transform = 'translate(' + (-slack * pan) + 'px,' + ((vh - H * S) / 2 - lift) + 'px) scale(' + S + ')';
+    stage.style.setProperty('--tag', Math.max(1, 0.9 / S).toFixed(3));        // a name is never written smaller than about 12px
+    room.classList.toggle('pannable', slack > 2 && !inside);
+    var narrow = slack > vw * 0.6;                                             // the window shows under two thirds of the desk
+    if (narrow !== stops) {
+      stops = narrow; room.classList.toggle('stops', stops);
+      if (!stops) DOORS.forEach(function (o) { if (o.waking) o.waking.warm(); });
+      if (open && !inside) { if (stops) goStop(nearest(), 0); else DOORS.forEach(function (o) { o.tag.classList.remove('on'); o.waking.go(0); }); }
+    }
   }
-  if (toggle && menu) {
-    toggle.addEventListener('click', function () {
-      var isOpen = menu.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
-      document.body.classList.toggle('nav-open', isOpen);
-    });
-    menu.querySelectorAll('a').forEach(function (link) { link.addEventListener('click', closeMenu); });
-    window.addEventListener('resize', function () { if (window.innerWidth > 900) closeMenu(); });
+  function panFor(centre) { var vw = room.clientWidth; return slack > 2 ? Math.min(1, Math.max(0, (centre * W * S - vw / 2) / slack)) : 0.5; }
+  function panTo(to, ms) {
+    if (panAnim) cancelAnimationFrame(panAnim);
+    if (still || ms <= 0 || slack <= 2) { pan = to; return place(); }
+    var from = pan, t0 = performance.now();
+    (function step(now) {
+      var t = Math.min(1, (now - t0) / ms), e = t * t * t * (t * (6 * t - 15) + 10);
+      pan = from + (to - from) * e; place();
+      if (t < 1) panAnim = requestAnimationFrame(step);
+    })(t0);
   }
-  var year = document.getElementById('year');
-  if (year) year.textContent = new Date().getFullYear();
-  var revealEls = document.querySelectorAll('.reveal');
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduceMotion || !('IntersectionObserver' in window)) {
-    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
-  } else {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
+  function sheet() {
+    if (room.clientWidth > 560 || !inside || !card.classList.contains('on')) return 0;
+    var vh = room.clientHeight, ch = card.offsetHeight, fy = inside.focus ? inside.focus[1] : 0.5;
+    return Math.max(0, Math.min(ch + (H * S - vh) / 2, (vh - H * S) / 2 + fy * H * S - (vh - ch) / 2));      // the point to keep in sight sits mid-way between the top and the card
+  }
+  function liftTo(to, ms) {
+    if (liftAnim) cancelAnimationFrame(liftAnim);
+    if (still || ms <= 0) { lift = to; return place(); }
+    var from = lift, t0 = performance.now();
+    (function step(now) {
+      var t = Math.min(1, (now - t0) / ms), e = t * t * (3 - 2 * t);
+      lift = from + (to - from) * e; place();
+      if (t < 1) liftAnim = requestAnimationFrame(step);
+    })(t0);
+  }
+  window.addEventListener('resize', function () { liftTo(sheet(), 0); });
+
+  // ---- a film: numbered pictures on a canvas, and a player that walks to a target step by the clock.
+  //      Step 0 shows nothing (what lies under the canvas is the picture). `has(k)` says whether picture k has arrived,
+  //      `paint(ctx, k)` draws it, `near(k, way)` is told where the film is so that pictures ahead can be made ready.
+  function film(count, canvas, seconds, has, paint, near) {
+    var ctx = canvas.getContext('2d'), cur = 0, target = 0, running = false, last = 0, arrived = null, fps = count / seconds;
+    function draw(k) { ctx.clearRect(0, 0, canvas.width, canvas.height); if (k > 0 && has(k)) paint(ctx, k); }
+    function done() { running = false; if (arrived) { var f = arrived; arrived = null; f(); } }
+    function tick(now) {
+      if (cur === target) return done();
+      var way = target > cur ? 1 : -1, due = Math.floor((now - last) * fps / 1000);
+      if (near) near(cur, way);
+      if (due >= 1) {
+        var next = cur + way * Math.min(due, Math.abs(target - cur));
+        while (next !== cur && next > 0 && !has(next)) next -= way;         // only pictures that have arrived
+        if (next !== cur) { cur = next; draw(cur); }
+        last = now;
+      }
+      requestAnimationFrame(tick);
+    }
+    return {
+      at: function () { return cur; },
+      go: function (to, then, faster) {
+        target = to; arrived = then || null; fps = count / seconds * (faster || 1);
+        if (still) { cur = to; draw(cur); return done(); }
+        if (!running) { running = true; last = performance.now(); requestAnimationFrame(tick); }
+      }
+    };
+  }
+  // a waking: its steps are packed on one sheet, six across
+  function sheetFilm(d, canvas) {
+    var COLS = 6, w = d.box[2], h = d.box[3], src = null, pic = null, warm = false;
+    var f = film(N, canvas, d.seconds, function () { return !!src; },
+      function (ctx, k) { ctx.drawImage(pic || src, ((k - 1) % COLS) * w, Math.floor((k - 1) / COLS) * h, w, h, 0, 0, w, h); });
+    // a decoded sheet is tens of megabytes: a wide window keeps them all ready, a phone only the one in front of the visitor
+    f.warm = function () {
+      if (warm || !src || !window.createImageBitmap) return; warm = true;
+      createImageBitmap(src).then(function (b) { if (warm && !pic) pic = b; else b.close(); }, function () { warm = false; });
+    };
+    f.cool = function () { warm = false; if (pic) { pic.close(); pic = null; } };
+    f.set = function (im) { src = im; if (!stops) f.warm(); };
+    return f;
+  }
+  // the camera's way in: one file a step, fetched after the room is shown, decoded a little ahead of where the film is
+  function stepsFilm(d, canvas) {
+    var imgs = [], ok = [], bmp = {}, got = 0, asked = false;
+    var f = film(M, canvas, 1.6, function (k) { return !!ok[k]; },
+      function (ctx, k) { ctx.drawImage((bmp[k] && bmp[k] !== 'wait') ? bmp[k] : imgs[k], 0, 0, canvas.width, canvas.height); },
+      function (cur, way) {
+        if (!window.createImageBitmap) return;
+        var ahead = stops ? 5 : 10, keep = stops ? 6 : 16;
+        for (var i = 0; i <= ahead; i++) (function (k) {
+          if (k < 1 || k > M || !ok[k] || bmp[k]) return;
+          bmp[k] = 'wait'; createImageBitmap(imgs[k]).then(function (b) { if (bmp[k] === 'wait') bmp[k] = b; else b.close(); }, function () { if (bmp[k] === 'wait') delete bmp[k]; });
+        })(cur + way * i);
+        for (var key in bmp) if ((key - cur) * way < -keep && bmp[key] && bmp[key].close) { bmp[key].close(); delete bmp[key]; }
       });
-    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
-    revealEls.forEach(function (el) { observer.observe(el); });
+    f.release = function () { for (var key in bmp) { if (bmp[key] && bmp[key].close) bmp[key].close(); delete bmp[key]; } };
+    f.load = function () {
+      if (asked) return; asked = true;
+      for (var k = 1; k <= M; k++) (function (k) { var im = new Image(); im.onload = function () { ok[k] = true; got++; }; im.src = PICS + d.id + '/m' + two(k) + '.jpg'; imgs[k] = im; })(k);
+    };
+    f.part = function () { return got / M; };
+    f.ready = function () { return got >= M; };
+    return f;
   }
+
+  // ---- the loading: the desk and the wakings arrive first, counted byte by byte; the camera's ways in follow once the room is shown
+  var loader = document.getElementById('loader'), bar = loader.querySelector('.bar i'), pct = document.getElementById('pct');
+  var total = META.bytes.desk, come = {}, landed = 0, wanted = 1 + DOORS.length, shown = false;
+  DOORS.forEach(function (d) { total += META.bytes[d.id]; });
+  function progress() {
+    var sum = 0; for (var k in come) sum += come[k];
+    var f = Math.min(1, sum / total); bar.style.transform = 'scaleX(' + f + ')'; pct.textContent = Math.round(f * 100) + '%';
+  }
+  function fetchPicture(url, key, size, then) {
+    function finish(src) {
+      var im = new Image();
+      im.onload = function () { come[key] = size; progress(); then(im); if (++landed >= wanted && !shown) { shown = true; window.setTimeout(reveal, 350); } };
+      im.src = src;
+    }
+    try {
+      var x = new XMLHttpRequest(); x.open('GET', url); x.responseType = 'blob';
+      x.onprogress = function (e) { come[key] = Math.min(size, e.loaded); progress(); };
+      x.onload = function () { if (x.status >= 200 && x.status < 300 && x.response) finish(URL.createObjectURL(x.response)); else finish(url); };
+      x.onerror = function () { finish(url); };
+      x.send();
+    } catch (err) { finish(url); }
+  }
+  fetchPicture(PICS + 'desk.jpg', 'desk', META.bytes.desk, function (im) { desk.src = im.src; });
+
+  // ---- the doors
+  var mv = document.getElementById('move'); mv.width = W; mv.height = H;
+  var inside = null, touched = false;
+  DOORS.forEach(function (d, i) {
+    var m = META[d.id]; d.box = m.box; d.centre = m.centre; d.closeCentre = m.close_centre;
+    var c = document.createElement('canvas'); c.className = 'clip'; c.setAttribute('aria-hidden', 'true');
+    c.width = d.box[2]; c.height = d.box[3];
+    c.style.left = d.box[0] + 'px'; c.style.top = d.box[1] + 'px'; c.style.width = d.box[2] + 'px'; c.style.height = d.box[3] + 'px';
+    stage.insertBefore(c, mv); d.canvas = c;
+    d.waking = sheetFilm(d, c);
+    d.going = stepsFilm(d, mv);
+    fetchPicture(PICS + d.id + '/wake.jpg', d.id, META.bytes[d.id], function (im) { d.waking.set(im); });
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'door'; b.setAttribute('aria-label', d.name + ': ' + d.hint);
+    var inset = d.id === 'notebook' ? [0.47, 0.20, 0.44, 0.64] : [0.10, 0.10, 0.80, 0.80];       // shut, the notebook is only the right half of its part
+    b.style.left = (d.box[0] + d.box[2] * inset[0]) + 'px'; b.style.top = (d.box[1] + d.box[3] * inset[1]) + 'px';
+    b.style.width = (d.box[2] * inset[2]) + 'px'; b.style.height = (d.box[3] * inset[3]) + 'px';
+    stage.appendChild(b); d.button = b;
+    var t = document.createElement('div'); t.className = 'tag';
+    var nb = document.createElement('b'); nb.textContent = d.name; var hs = document.createElement('span'); hs.textContent = d.hint;
+    var where = d.at || m.label; if (where[2] === 'above') t.classList.add('above');
+    t.appendChild(nb); t.appendChild(hs); t.style.left = where[0] + 'px'; t.style.top = where[1] + 'px';
+    stage.appendChild(t); d.tag = t;
+    function wake() {
+      if (inside || dragged) return;
+      if (stops) { if (ORDER[at] !== d) goStop(ORDER.indexOf(d), 500); return; }
+      touched = true; guide.classList.add('gone');
+      DOORS.forEach(function (o) { if (o !== d && o.waking.at() > 0) { o.tag.classList.remove('on'); o.waking.go(0, null, 2); } });
+      stage.insertBefore(d.canvas, mv);                             // the one being looked at lies over the others
+      d.tag.classList.add('on'); d.waking.go(N); d.going.load();
+    }
+    function sleep() { if (inside || stops) return; d.tag.classList.remove('on'); d.waking.go(0); }
+    b.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'touch') wake(); });
+    b.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'touch') sleep(); });
+    b.addEventListener('focus', wake);
+    b.addEventListener('blur', sleep);
+    b.addEventListener('click', function () { if (!dragged) enter(d); });
+  });
+
+  // ---- stops: on a narrow window the desk is walked one thing at a time, from left to right as they lie. The thing in front of the visitor is awake;
+  //      a swipe goes to its neighbour, a name goes straight to it, and the bar or the thing itself is the way in.
+  var ORDER = DOORS.slice().sort(function (a, b) { return a.centre - b.centre; });
+  var nav = document.getElementById('stops'), now = nav.querySelector('.now'), tabs = nav.querySelector('.tabs');
+  ORDER.forEach(function (d, i) {
+    var t = document.createElement('button'); t.type = 'button'; t.textContent = d.name;
+    t.addEventListener('click', function () { goStop(i, 650); }); tabs.appendChild(t);
+  });
+  function stopOf(d) { return panFor(d.centre); }
+  function nearest() { var best = 0, gap = 9; ORDER.forEach(function (d, i) { var g = Math.abs(stopOf(d) - pan); if (g < gap) { gap = g; best = i; } }); return best; }
+  function mark(i) {
+    at = Math.max(0, Math.min(ORDER.length - 1, i)); var d = ORDER[at];
+    now.querySelector('b').textContent = d.name; now.querySelector('.what span').textContent = d.hint; now.setAttribute('aria-label', 'Open ' + d.name + ': ' + d.hint);
+    [].forEach.call(tabs.children, function (t, k) { if (k === at) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
+    return d;
+  }
+  function goStop(i, ms) {
+    var d = mark(i); touched = true;
+    panTo(stopOf(d), ms);
+    DOORS.forEach(function (o) { if (o !== d) o.waking.cool(); }); d.waking.warm();
+    if (!inside) {
+      DOORS.forEach(function (o) { if (o !== d && o.waking.at() > 0) o.waking.go(0, null, 2); });
+      stage.insertBefore(d.canvas, mv); d.waking.go(N);
+    }
+    d.going.load();
+  }
+  now.addEventListener('click', function () { enter(ORDER[at]); });
+
+  // ---- choosing a door sends the camera in; Back, or Escape, brings it out the way it came
+  function fill(d) {
+    card.querySelector('.eyebrow').textContent = d.eyebrow; card.querySelector('h2').textContent = d.title; card.querySelector('.body').textContent = d.body;
+    var facts = card.querySelector('dl'); facts.textContent = '';
+    d.facts.forEach(function (f) {
+      var row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+      dt.textContent = f[0]; dd.textContent = f[1]; row.appendChild(dt); row.appendChild(dd); facts.appendChild(row);
+    });
+    var links = card.querySelector('.links'); links.textContent = '';
+    d.links.forEach(function (l, i) { var a = document.createElement('a'); a.textContent = l[0]; a.href = l[1]; a.target = '_blank'; a.rel = 'noopener noreferrer'; if (!i) a.className = 'first'; links.appendChild(a); });
+    card.querySelector('.out').textContent = (mouse || window.matchMedia('(hover: hover)').matches ? 'Click' : 'Tap') + ' anywhere to step back to the desk.'; card.scrollTop = 0;
+  }
+  function enter(d) {
+    if (inside) return;
+    touched = true; inside = d; room.classList.add('inside'); guide.classList.add('gone'); place(); fill(d); glass();
+    if (stops) { mark(ORDER.indexOf(d)); d.waking.warm(); }
+    DOORS.forEach(function (o) { o.tag.classList.remove('on'); if (o !== d && o.waking.at() > 0) o.waking.go(0, null, 2); });
+    stage.insertBefore(d.canvas, mv);
+    d.waking.go(N, function () {
+      (function start() {                                           // the camera leaves only when every picture of its way has arrived
+        if (inside !== d) return;
+        if (!d.going.ready()) { d.going.load(); wait.style.transform = 'scaleX(' + d.going.part() + ')'; wait.classList.add('on'); return window.setTimeout(start, 80); }
+        wait.classList.remove('on');
+        panTo(panFor(d.focus && slack > room.clientWidth ? d.focus[0] : d.closeCentre), 1500);
+        d.going.go(M, function () { if (inside === d) { card.classList.add('on'); back.classList.add('on'); back.focus({ preventScroll: true }); liftTo(sheet(), 700); } });
+      })();
+    });
+  }
+  function leave() {
+    var d = inside; if (!d) return;
+    card.classList.remove('on'); back.classList.remove('on'); wait.classList.remove('on'); liftTo(0, 600);
+    panTo(stops ? stopOf(d) : panFor(d.centre), 1500);
+    d.going.go(0, function () {
+      inside = null; room.classList.remove('inside'); place(); d.button.blur(); glass(); d.going.release();
+      if (stops) return goStop(ORDER.indexOf(d), 0);                // at a stop, the thing in front stays awake
+      var under = document.elementFromPoint(mx, my);                // still over the door it came out of: that door stays awake
+      if (mouse && under === d.button) d.tag.classList.add('on'); else d.waking.go(0);
+    });
+  }
+  back.addEventListener('click', leave);
+  // inside, a click anywhere but the card comes back out
+  room.addEventListener('click', function (e) { if (inside && !e.target.closest('#card, #back, .door, #stops')) leave(); });
+
+  // ---- the glass: follows a mouse, shows a plus over a door and a minus inside; a finger never sees it
+  var loupe = document.getElementById('loupe'), mouse = false, mx = -1, my = -1;
+  function glass(target) {
+    if (!mouse) return loupe.classList.remove('on');
+    target = target || document.elementFromPoint(mx, my);
+    var on = !!target && !loader.contains(target) && (inside ? !target.closest('#card, #back') : !!target.closest('.door') && !dragged);
+    loupe.classList.toggle('on', on); if (on) loupe.classList.toggle('minus', !!inside);
+  }
+  window.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') { if (mouse) { mouse = false; room.classList.remove('loupe'); glass(); } return; }
+    if (!mouse) { mouse = true; room.classList.add('loupe'); }
+    mx = e.clientX; my = e.clientY; loupe.style.transform = 'translate(' + mx + 'px,' + my + 'px)'; glass(e.target);
+  }, { passive: true });
+  document.documentElement.addEventListener('mouseleave', function () { loupe.classList.remove('on'); });
+  window.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') leave();
+    if (!inside && slack > 2 && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) panTo(Math.min(1, Math.max(0, pan + (e.key === 'ArrowRight' ? 0.25 : -0.25))), 500);
+  });
+
+  // ---- looking round a picture wider than the window: drag, swipe, or a sideways wheel
+  var dragged = false, drag = null;
+  room.addEventListener('pointerdown', function (e) { if (inside || slack <= 2) return; drag = { x: e.clientX, pan: pan, id: e.pointerId }; dragged = false; });
+  room.addEventListener('pointermove', function (e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    var dx = e.clientX - drag.x;
+    if (!dragged && Math.abs(dx) > 7) { dragged = true; room.classList.add('dragging'); touched = true; guide.classList.add('gone'); if (panAnim) cancelAnimationFrame(panAnim); }
+    if (dragged) { pan = Math.min(1, Math.max(0, drag.pan - dx / slack)); place(); }
+  });
+  function drop(e) {
+    var was = drag, moved = dragged; drag = null; room.classList.remove('dragging'); window.setTimeout(function () { dragged = false; }, 0);
+    if (!stops || !was || !moved || inside) return;
+    var dx = e.clientX - was.x, to = nearest();                    // let go: settle on the nearest thing, or on the neighbour after a short flick
+    if (to === at && Math.abs(dx) > 36) to = at + (dx < 0 ? 1 : -1);
+    goStop(to, 420);
+  }
+  room.addEventListener('pointerup', drop); room.addEventListener('pointercancel', drop);
+  room.addEventListener('wheel', function (e) {
+    if (inside || slack <= 2) return;
+    var dx = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : (e.shiftKey ? e.deltaY : 0);
+    if (dx) { pan = Math.min(1, Math.max(0, pan + dx / slack)); place(); }
+  }, { passive: true });
+
+  // ---- the room is shown; each door wakes once in turn, so that the desk is seen to be alive; then the ways in are fetched
+  function reveal() {
+    place(); loader.classList.add('gone'); open = true;
+    if (stops) {                                                    // a phone opens on the laptop, in the middle of the desk, and the laptop wakes
+      pan = stopOf(mark(ORDER.indexOf(DOORS[3]))); place();
+      return window.setTimeout(function () { if (stops && !inside && !touched) goStop(at, 0); }, 900);
+    }
+    if (slack > room.clientWidth * 0.25) guide.textContent = 'Drag to look round the desk. Choose one of five things.';
+    DOORS.forEach(function (d, i) {
+      window.setTimeout(function () {
+        if (touched || inside) return;
+        d.tag.classList.add('on');
+        d.waking.go(N, function () { window.setTimeout(function () { if (!touched && !inside) { d.tag.classList.remove('on'); d.waking.go(0); } }, 700); });
+      }, 1400 + i * 1500);
+    });
+    window.setTimeout(function () { DOORS.forEach(function (d) { d.going.load(); }); }, 1200);
+  }
+  place();
 })();
 </script>
 </body>

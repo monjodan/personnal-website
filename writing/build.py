@@ -3,8 +3,8 @@
 # requires-python = ">=3.11"
 # dependencies = ["markdown"]
 # ///
-"""Render writing/src/*.md into the essay pages, /writing/index.html, the
-home-page essay list and /writing/feed.xml.  Run:  uv run writing/build.py
+"""Render writing/src/*.md into the essay pages, /writing/index.html and
+/writing/feed.xml.  Run:  uv run writing/build.py
 
 Front matter keys: title, date (YYYY-MM-DD), summary, slug, lead, alt.
 Bracketed source markers like [arxiv.org] become visible placeholder links;
@@ -75,13 +75,6 @@ def card(e):  # /writing/ list entry
             f'    <p>{html.escape(e["summary"])}</p>\n  </div>\n</article>')
 
 
-def row(e):  # home-page list entry
-    return (f'        <article class="essay-row reveal">\n'
-            f'          <div class="timeline-date"><time datetime="{e["date"]}">{long_date(e["date"])}</time></div>\n'
-            f'          <div><h3><a href="/writing/{e["slug"]}/">{html.escape(e["title"])}</a></h3>'
-            f'<p>{html.escape(e["summary"])}</p></div>\n        </article>')
-
-
 def feed(essays):
     def item(e):
         when = format_datetime(dt.datetime.combine(e["date"], dt.time(9), SEOUL))
@@ -110,10 +103,6 @@ def main():
                  content=fill("index.html", items="\n".join(card(e) for e in essays)))
     (WRITING / "index.html").write_text(index, encoding="utf-8")
     (WRITING / "feed.xml").write_text(feed(essays), encoding="utf-8")
-    home = ROOT / "index.html"
-    marked = re.compile(r"(<!-- writing:list -->).*?(\n\s*<!-- /writing:list -->)", re.S)
-    rows = "\n".join(row(e) for e in essays[:3])
-    home.write_text(marked.sub(lambda m: m.group(1) + "\n" + rows + m.group(2), home.read_text(encoding="utf-8")), encoding="utf-8")
 
 
 if __name__ == "__main__":
